@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Our_cards", "Our_cards.csproj", "{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{89DC6D2C-9C34-47DA-A9BD-5F060A15B386}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
