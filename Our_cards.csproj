@@ -61,6 +61,10 @@
         <None Include="Our_cards/**"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Our-cardsCode\cards\" />
+    </ItemGroup>
+
     <Target Name="CheckDependencyPaths">
         <Error
                 Text=" Slay the Spire 2 data not found at path '$(Sts2DataDir)'"
